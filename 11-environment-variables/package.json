@@ -1,0 +1,16 @@
+{
+  "name": "11-environment-variables",
+  "version": "1.0.0",
+  "description": "Webpack Environment Variables Tutorial",
+  "private": true,
+  "scripts": {
+    "build": "webpack",
+    "build:dev": "webpack --env goal=development",
+    "build:prod": "webpack --env goal=production"
+  },
+  "devDependencies": {
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.4",
+    "dotenv-webpack": "^8.0.1"
+  }
+}

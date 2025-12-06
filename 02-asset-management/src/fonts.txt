@@ -1,0 +1,17 @@
+字体文件说明
+
+需要的字体文件：
+- my-font.woff
+- my-font.woff2
+
+获取字体的方式：
+
+1. Google Fonts
+   访问：https://fonts.google.com/
+   下载任意字体，重命名为 my-font.woff 和 my-font.woff2
+
+2. 系统字体转换
+   使用在线工具：https://www.fontsquirrel.com/tools/webfont-generator
+   上传 TTF 字体文件，生成 WOFF 格式
+
+3. 或者注释掉 CSS 中的字体相关代码也可以运行示例

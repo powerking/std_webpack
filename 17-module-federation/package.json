@@ -1,0 +1,18 @@
+{
+  "name": "17-module-federation",
+  "version": "1.0.0",
+  "description": "Webpack Module Federation Tutorial",
+  "private": true,
+  "scripts": {
+    "start:host": "webpack serve --config webpack.host.js",
+    "start:remote": "webpack serve --config webpack.remote.js",
+    "build:host": "webpack --config webpack.host.js",
+    "build:remote": "webpack --config webpack.remote.js"
+  },
+  "devDependencies": {
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^4.15.1",
+    "html-webpack-plugin": "^5.5.3"
+  }
+}

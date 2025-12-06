@@ -1,0 +1,17 @@
+{
+  "name": "08-tree-shaking",
+  "version": "1.0.0",
+  "description": "Webpack Tree Shaking Tutorial",
+  "private": true,
+  "sideEffects": false,
+  "scripts": {
+    "build": "webpack"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.4"
+  }
+}

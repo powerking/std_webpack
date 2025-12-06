@@ -1,0 +1,10 @@
+这个文件是占位说明文件。
+
+实际使用时，请将任意 PNG 图片重命名为 icon.png 放在此目录。
+
+或者从以下网站下载免费图标：
+- https://www.iconfinder.com/
+- https://iconify.design/
+- https://www.flaticon.com/
+
+建议尺寸：64x64 或 128x128 像素

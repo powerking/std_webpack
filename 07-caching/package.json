@@ -1,0 +1,20 @@
+{
+  "name": "07-caching",
+  "version": "1.0.0",
+  "description": "Webpack Caching Tutorial",
+  "private": true,
+  "scripts": {
+    "build": "webpack"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.4",
+    "html-webpack-plugin": "^5.5.3"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}

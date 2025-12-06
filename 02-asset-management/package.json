@@ -1,0 +1,21 @@
+{
+  "name": "02-asset-management",
+  "version": "1.0.0",
+  "description": "Webpack Asset Management Tutorial",
+  "private": true,
+  "scripts": {
+    "build": "webpack"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.4",
+    "style-loader": "^3.3.3",
+    "css-loader": "^6.8.1"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}

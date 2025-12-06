@@ -1,0 +1,16 @@
+{
+  "name": "12-shimming",
+  "version": "1.0.0",
+  "description": "Webpack Shimming Tutorial",
+  "private": true,
+  "scripts": {
+    "build": "webpack"
+  },
+  "devDependencies": {
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.4"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}

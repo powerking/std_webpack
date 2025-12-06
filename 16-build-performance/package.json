@@ -1,0 +1,24 @@
+{
+  "name": "16-build-performance",
+  "version": "1.0.0",
+  "description": "Webpack Build Performance Tutorial",
+  "private": true,
+  "scripts": {
+    "build": "webpack",
+    "build:fast": "webpack --cache",
+    "build:analyze": "webpack --env analyze"
+  },
+  "devDependencies": {
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.4",
+    "html-webpack-plugin": "^5.5.3",
+    "webpack-bundle-analyzer": "^4.9.0",
+    "thread-loader": "^4.0.2",
+    "cache-loader": "^4.1.0",
+    "hard-source-webpack-plugin": "^0.13.1",
+    "speed-measure-webpack-plugin": "^1.5.0"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}
